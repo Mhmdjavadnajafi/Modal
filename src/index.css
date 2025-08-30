@@ -1,0 +1,30 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #FAFAFA;
+}
+@font-face {
+  font-family: 'vazir-light';
+  src: url('./assets/fonts/Vazirmatn-Light.ttf')format('truetype');
+}
+@font-face {
+  font-family: 'vazir-medium';
+  src: url('./assets/fonts/Vazirmatn-Medium.ttf')format('truetype');
+}
+.vazir-light{
+  font-family: Vazir FD, sans-serif;
+  font-weight: lighter;
+}
+.vazir-medium {
+    font-family: Vazir FD, sans-serif;
+}
+.btn:hover{
+  background-color: #F7F7F7;
+}
+.numberPersian{
+  font-family: Vazir FD, sans-serif;
+  font-weight: lighter;
+}
